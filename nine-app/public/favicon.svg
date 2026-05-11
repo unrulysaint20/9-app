@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Black background circle -->
+  <rect width="64" height="64" rx="14" fill="#000"/>
+  <!-- Left horn -->
+  <path d="M 16 36 C 15 26 18 16 22 16 C 26 16 27 24 26 36 Z" fill="white"/>
+  <!-- Right horn -->
+  <path d="M 36 36 C 35 24 36 16 40 16 C 44 16 47 26 46 36 Z" fill="white"/>
+  <!-- The numeral 9 -->
+  <text x="32" y="54" font-family="-apple-system, Helvetica Neue, sans-serif"
+        font-size="36" font-weight="800" fill="white"
+        text-anchor="middle" letter-spacing="-2">9</text>
+</svg>
